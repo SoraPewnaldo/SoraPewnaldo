@@ -274,11 +274,11 @@
 
 > 🏝️ **3D Contribution Island City (GitHub Actions Automation):** Configured in [`.github/workflows/profile-3d.yml`](./.github/workflows/profile-3d.yml) using [`yoshi389111/github-profile-3d-contrib`](https://github.com/yoshi389111/github-profile-3d-contrib). Once pushed and triggered on GitHub Actions, it generates `./profile-3d-contrib/profile-night-view.svg` daily at 18:30 UTC (see [`IMPLEMENTATION.md`](./IMPLEMENTATION.md) to enable the live 3D graph image block after the first workflow run).
 
-<!-- After running .github/workflows/profile-3d.yml on GitHub, uncomment below to display the 3D Contribution City:
+
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="SoraPewnaldo 3D Contribution City" />
 </div>
--->
+
 
 ---
 
