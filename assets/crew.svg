@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="100%" role="img" aria-label="Chapter 03 — The Pirate Crew and Ship Arsenal">
+  <defs>
+    <linearGradient id="crewGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="50%" stop-color="#123B50"/>
+      <stop offset="100%" stop-color="#07111A"/>
+    </linearGradient>
+    <style>
+      .h { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 3px; }
+      .m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1200" height="118" rx="14" fill="url(#crewGrad)" stroke="#E7BC68" stroke-opacity="0.6" stroke-width="1.6"/>
+  <!-- Crossed Anchor & Spyglass Lines -->
+  <path d="M 32 59 L 230 59" stroke="#167C80" stroke-width="2.2"/>
+  <path d="M 970 59 L 1168 59" stroke="#167C80" stroke-width="2.2"/>
+  <circle cx="242" cy="59" r="5" fill="#F28C45"/>
+  <circle cx="958" cy="59" r="5" fill="#F28C45"/>
+  <text x="600" y="46" text-anchor="middle" fill="#E7BC68" font-size="12" class="m">CHAPTER 03 // SHIP ROLES &amp; LOG POSE INSTRUMENTS</text>
+  <text x="600" y="84" text-anchor="middle" fill="#F5F5F0" font-size="29" class="h">⚓ THE CREW — PIRATE FLEET ARSENAL</text>
+</svg>

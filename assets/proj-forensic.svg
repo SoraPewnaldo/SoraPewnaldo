@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="100%" role="img" aria-label="FORENSIC-AI Poneglyph Cipher Lab Illustration">
+  <defs>
+    <linearGradient id="forBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <style>.m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 700; }</style>
+  </defs>
+  <rect width="360" height="190" rx="12" fill="url(#forBg)" stroke="#167C80" stroke-width="1.8"/>
+  <!-- Ancient Cipher Poneglyph Monolith Slab -->
+  <g transform="translate(22, 26)">
+    <rect width="128" height="138" rx="6" fill="#0B1925" stroke="#E7BC68" stroke-width="1.8"/>
+    <g transform="translate(18, 16)" stroke="#167C80" stroke-width="1">
+      <rect x="0" y="0" width="22" height="22" fill="#167C80" fill-opacity="0.35"/>
+      <rect x="24" y="0" width="22" height="22" fill="#F28C45" fill-opacity="0.55"/>
+      <rect x="48" y="0" width="22" height="22" fill="#123B50"/>
+      <rect x="72" y="0" width="22" height="22" fill="#167C80" fill-opacity="0.3"/>
+      <rect x="0" y="24" width="22" height="22" fill="#123B50"/>
+      <rect x="24" y="24" width="22" height="22" fill="#FFE08C" fill-opacity="0.6"/>
+      <rect x="48" y="24" width="22" height="22" fill="#F28C45" fill-opacity="0.6"/>
+      <rect x="72" y="24" width="22" height="22" fill="#123B50"/>
+      <rect x="0" y="48" width="22" height="22" fill="#167C80" fill-opacity="0.35"/>
+      <rect x="24" y="48" width="22" height="22" fill="#123B50"/>
+      <rect x="48" y="48" width="22" height="22" fill="#FFE08C" fill-opacity="0.5"/>
+      <rect x="72" y="48" width="22" height="22" fill="#167C80" fill-opacity="0.45"/>
+    </g>
+    <line x1="16" y1="30" x2="112" y2="30" stroke="#FFE08C" stroke-width="2.2">
+      <animate attributeName="y1" values="18;86;18" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="18;86;18" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <text x="64" y="114" text-anchor="middle" fill="#FFE08C" font-size="10" class="m">PONEGLYPH // ViT</text>
+    <text x="64" y="128" text-anchor="middle" fill="#9FD1D3" font-size="9" class="m">MTCNN DETECTOR</text>
+  </g>
+  <g transform="translate(168, 30)">
+    <text x="0" y="18" fill="#FFE08C" font-size="11.5" class="m">FORENSIC-AI // CIPHER</text>
+    <text x="0" y="46" fill="#F5F5F0" font-size="11" class="m">FF++   : 99.12% AUC</text>
+    <text x="0" y="68" fill="#9FD1D3" font-size="11" class="m">CelebDF: 97.31% AUC</text>
+    <text x="0" y="90" fill="#F2E6C9" font-size="11" class="m">WildDF : 90.60% AUC</text>
+    <rect x="0" y="106" width="168" height="26" rx="5" fill="#167C80" fill-opacity="0.35" stroke="#E7BC68"/>
+    <text x="84" y="123" text-anchor="middle" fill="#FFE08C" font-size="10" class="m">AUC · CLLR · HTER</text>
+  </g>
+</svg>

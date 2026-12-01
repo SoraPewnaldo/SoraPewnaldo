@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-label="Grand Line Archipelago Treasure Map of Verified Achievements">
+  <defs>
+    <linearGradient id="mapOcean" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <linearGradient id="mapScroll" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7EDD5"/>
+      <stop offset="60%" stop-color="#F2E6C9"/>
+      <stop offset="100%" stop-color="#DFC793"/>
+    </linearGradient>
+    <style>
+      .t { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 2px; }
+      .cardTitle { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 800; }
+      .mono { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="400" rx="16" fill="url(#mapOcean)" stroke="#E7BC68" stroke-opacity="0.5" stroke-width="1.6"/>
+
+  <!-- Torn Nautical Sea Chart Parchment -->
+  <path d="M 20 18 L 1180 18 L 1176 130 L 1182 260 L 1177 382 L 22 382 L 17 250 L 23 120 Z" fill="url(#mapScroll)" stroke="#7A4F25" stroke-width="2.8"/>
+  <rect x="34" y="30" width="1132" height="340" rx="6" fill="none" stroke="#123B50" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="10 4"/>
+
+  <!-- Sea Chart Latitude / Compass Rhumb Lines -->
+  <g stroke="#8B5E34" stroke-opacity="0.16" stroke-width="1">
+    <line x1="34" y1="120" x2="1166" y2="330"/>
+    <line x1="34" y1="330" x2="1166" y2="120"/>
+    <line x1="300" y1="30" x2="300" y2="370"/>
+    <line x1="600" y1="30" x2="600" y2="370"/>
+    <line x1="900" y1="30" x2="900" y2="370"/>
+  </g>
+
+  <!-- Faint Island Topographic Contours Behind Route -->
+  <g fill="#C6AB74" fill-opacity="0.32" stroke="#8B5E34" stroke-opacity="0.35" stroke-width="1.2">
+    <path d="M 75 268 Q 145 232 215 262 Q 235 292 165 304 Q 88 296 75 268 Z"/>
+    <path d="M 305 186 Q 375 150 445 178 Q 458 212 385 224 Q 312 216 305 186 Z"/>
+    <path d="M 525 270 Q 595 236 668 265 Q 678 298 608 310 Q 532 300 525 270 Z"/>
+    <path d="M 745 186 Q 815 152 890 180 Q 902 212 825 224 Q 752 214 745 186 Z"/>
+    <path d="M 968 268 Q 1045 234 1118 264 Q 1128 298 1052 310 Q 975 300 968 268 Z"/>
+  </g>
+
+  <!-- Classic Sea Chart Compass Rose -->
+  <g transform="translate(1105, 84)" opacity="0.35">
+    <circle r="40" fill="none" stroke="#123B50" stroke-width="1.6"/>
+    <polygon points="0,-38 6,-7 0,-2 -6,-7" fill="#B93822"/>
+    <polygon points="0,38 6,7 0,2 -6,7" fill="#123B50"/>
+    <polygon points="38,0 7,6 2,0 7,-6" fill="#123B50"/>
+    <polygon points="-38,0 -7,6 -2,0 -7,-6" fill="#123B50"/>
+  </g>
+
+  <!-- Header -->
+  <text x="54" y="66" fill="#123B50" font-size="25" class="t">🗺️ CHAPTER 06 // GRAND LINE ARCHIPELAGO — CONQUERED ISLANDS</text>
+  <text x="54" y="90" fill="#5A3A1B" font-size="12.5" class="mono">VERIFIED STAGE ACCOLADES · RANGMANCH NU LEADERSHIP · CISCO NETWORKING ACADEMY</text>
+
+  <!-- Animated Red-Line Sea Route -->
+  <path id="voyagePath" d="M 155 262 C 245 168, 310 260, 381 206 C 460 152, 530 288, 603 262 C 685 225, 750 158, 825 206 C 900 258, 975 278, 1047 262" fill="none" stroke="#B93822" stroke-width="3.5" stroke-dasharray="10 7" stroke-opacity="0.78">
+    <animate attributeName="stroke-dashoffset" from="0" to="-34" dur="2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Island 1: GD Goenka (1st Prize) -->
+  <g transform="translate(52, 118)">
+    <rect width="206" height="108" rx="10" fill="#0B1925" stroke="#E7BC68" stroke-width="2"/>
+    <text x="14" y="28" fill="#FFE08C" font-size="11.5" class="cardTitle">🥇 1ST PRIZE · THEATRE</text>
+    <text x="14" y="50" fill="#F5F5F0" font-size="13" class="cardTitle">GD Goenka University</text>
+    <text x="14" y="72" fill="#9FD1D3" font-size="11.5" class="mono">Theatre Competition</text>
+    <text x="14" y="94" fill="#F28C45" font-size="11" class="mono">✖ Island Conquered</text>
+  </g>
+  <!-- Crimson X Marker -->
+  <g transform="translate(155, 262)" stroke="#B93822" stroke-width="4" stroke-linecap="round">
+    <line x1="-9" y1="-9" x2="9" y2="9"/><line x1="9" y1="-9" x2="-9" y2="9"/>
+  </g>
+
+  <!-- Island 2: MNIT Jaipur -->
+  <g transform="translate(278, 236)">
+    <rect width="206" height="108" rx="10" fill="#0B1925" stroke="#167C80" stroke-width="2"/>
+    <text x="14" y="28" fill="#E7BC68" font-size="11.5" class="cardTitle">🥈 2ND PRIZE · NUKKAD NATAK</text>
+    <text x="14" y="50" fill="#F5F5F0" font-size="13" class="cardTitle">MNIT Jaipur</text>
+    <text x="14" y="72" fill="#9FD1D3" font-size="11.5" class="mono">Street Play Competition</text>
+    <text x="14" y="94" fill="#F28C45" font-size="11" class="mono">✖ Island Conquered</text>
+  </g>
+  <g transform="translate(381, 206)" stroke="#B93822" stroke-width="4" stroke-linecap="round">
+    <line x1="-9" y1="-9" x2="9" y2="9"/><line x1="9" y1="-9" x2="-9" y2="9"/>
+  </g>
+
+  <!-- Island 3: LNMIIT Jaipur -->
+  <g transform="translate(500, 118)">
+    <rect width="206" height="108" rx="10" fill="#0B1925" stroke="#167C80" stroke-width="2"/>
+    <text x="14" y="28" fill="#E7BC68" font-size="11.5" class="cardTitle">🥈 2ND PRIZE · NUKKAD NATAK</text>
+    <text x="14" y="50" fill="#F5F5F0" font-size="13" class="cardTitle">LNMIIT Jaipur</text>
+    <text x="14" y="72" fill="#9FD1D3" font-size="11.5" class="mono">Street Play Competition</text>
+    <text x="14" y="94" fill="#F28C45" font-size="11" class="mono">✖ Island Conquered</text>
+  </g>
+  <g transform="translate(603, 262)" stroke="#B93822" stroke-width="4" stroke-linecap="round">
+    <line x1="-9" y1="-9" x2="9" y2="9"/><line x1="9" y1="-9" x2="-9" y2="9"/>
+  </g>
+
+  <!-- Island 4: BML Munjal -->
+  <g transform="translate(722, 236)">
+    <rect width="206" height="108" rx="10" fill="#0B1925" stroke="#167C80" stroke-width="2"/>
+    <text x="14" y="28" fill="#E7BC68" font-size="11.5" class="cardTitle">🥈 2ND PRIZE · NUKKAD NATAK</text>
+    <text x="14" y="50" fill="#F5F5F0" font-size="13" class="cardTitle">BML Munjal University</text>
+    <text x="14" y="72" fill="#9FD1D3" font-size="11.5" class="mono">Street Play Competition</text>
+    <text x="14" y="94" fill="#F28C45" font-size="11" class="mono">✖ Island Conquered</text>
+  </g>
+  <g transform="translate(825, 206)" stroke="#B93822" stroke-width="4" stroke-linecap="round">
+    <line x1="-9" y1="-9" x2="9" y2="9"/><line x1="9" y1="-9" x2="-9" y2="9"/>
+  </g>
+
+  <!-- Island 5: Rangmanch NU + Cisco Certs -->
+  <g transform="translate(944, 118)">
+    <rect width="206" height="108" rx="10" fill="#123B50" stroke="#F28C45" stroke-width="2"/>
+    <text x="14" y="28" fill="#F28C45" font-size="11.5" class="cardTitle">🎭 RANGMANCH NU · CISCO</text>
+    <text x="14" y="50" fill="#F5F5F0" font-size="12.5" class="cardTitle">Secretary · Dramatics</text>
+    <text x="14" y="72" fill="#F2E6C9" font-size="11" class="mono">Cisco Cybersec Virtual</text>
+    <text x="14" y="94" fill="#FFE08C" font-size="11" class="mono">Internship &amp; Certs (2026)</text>
+  </g>
+  <circle cx="1047" cy="262" r="9" fill="#F28C45" stroke="#0B1925" stroke-width="2">
+    <animate attributeName="r" values="7;11;7" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

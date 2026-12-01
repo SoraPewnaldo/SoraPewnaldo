@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="100%" role="img" aria-label="Pirate Ship Helm and Log Pose Orbit of Ayush Dakwal's Technology Crew">
+  <defs>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#167C80" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#123B50" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#07111A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgOrbit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060F18"/>
+      <stop offset="50%" stop-color="#0B1925"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <style>
+      .cat { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 800; letter-spacing: 1.2px; }
+      .role { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 700; }
+      .tech { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; font-weight: 600; }
+      .core { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 2px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" rx="16" fill="url(#bgOrbit)" stroke="#E7BC68" stroke-opacity="0.45" stroke-width="1.6"/>
+  <circle cx="600" cy="300" r="285" fill="url(#coreGlow)"/>
+
+  <!-- Grand Line Chart Rings & Rotating Ship's Helm -->
+  <g transform="translate(600, 300)">
+    <circle r="252" fill="none" stroke="#167C80" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="10 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="190" fill="none" stroke="#E7BC68" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 10">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="42s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Connector Lines -->
+    <g stroke="#E7BC68" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="0" y1="0" x2="-395" y2="-190"/>
+      <line x1="0" y1="0" x2="-415" y2="0"/>
+      <line x1="0" y1="0" x2="-395" y2="190"/>
+      <line x1="0" y1="0" x2="0" y2="-218"/>
+      <line x1="0" y1="0" x2="395" y2="-190"/>
+      <line x1="0" y1="0" x2="415" y2="0"/>
+      <line x1="0" y1="0" x2="395" y2="190"/>
+    </g>
+
+    <!-- Orbiting Log Pose Beacons -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      <circle cx="190" cy="0" r="5" fill="#F28C45"/>
+      <circle cx="-190" cy="0" r="5" fill="#E7BC68"/>
+    </g>
+
+    <!-- Ship's Wooden & Gold Steering Wheel (Helm) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="45s" repeatCount="indefinite"/>
+      <!-- 8 Helm Handles -->
+      <g stroke="#8B5E34" stroke-width="7" stroke-linecap="round">
+        <line x1="0" y1="-112" x2="0" y2="112"/>
+        <line x1="-112" y1="0" x2="112" y2="0"/>
+        <line x1="-79" y1="-79" x2="79" y2="79"/>
+        <line x1="-79" y1="79" x2="79" y2="-79"/>
+      </g>
+      <!-- Gold Handle Tips -->
+      <g fill="#E7BC68">
+        <circle cx="0" cy="-114" r="5.5"/><circle cx="0" cy="114" r="5.5"/>
+        <circle cx="-114" cy="0" r="5.5"/><circle cx="114" cy="0" r="5.5"/>
+        <circle cx="-80" cy="-80" r="5.5"/><circle cx="80" cy="80" r="5.5"/>
+        <circle cx="-80" cy="80" r="5.5"/><circle cx="80" cy="-80" r="5.5"/>
+      </g>
+      <circle r="86" fill="none" stroke="#8B5E34" stroke-width="11"/>
+      <circle r="86" fill="none" stroke="#E7BC68" stroke-width="2"/>
+    </g>
+
+    <!-- Center Log Pose Crystal Core -->
+    <circle r="56" fill="#07111A" stroke="#E7BC68" stroke-width="2.5"/>
+    <circle r="48" fill="#167C80" fill-opacity="0.32" stroke="#9FD1D3" stroke-width="1.2"/>
+    <text x="0" y="-6" text-anchor="middle" fill="#FFE08C" font-size="13.5" class="core">GRAND</text>
+    <text x="0" y="13" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="core">LINE</text>
+    <text x="0" y="29" text-anchor="middle" fill="#F28C45" font-size="9.5" class="tech">CREW HELM</text>
+  </g>
+
+  <!-- TOP CENTER: SWORDSMANSHIP / PROGRAMMING -->
+  <g transform="translate(440, 18)">
+    <rect width="320" height="104" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#E7BC68" stroke-width="1.8"/>
+    <rect width="320" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="320" height="15" fill="#123B50"/>
+    <text x="160" y="20" text-anchor="middle" fill="#FFE08C" font-size="12.5" class="cat">⚔️ COMBAT · PROGRAMMING</text>
+    <text x="160" y="54" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">Python  ·  Java</text>
+    <text x="160" y="77" text-anchor="middle" fill="#9FD1D3" font-size="13.5" class="tech">JavaScript  ·  TypeScript</text>
+    <text x="160" y="96" text-anchor="middle" fill="#F28C45" font-size="10.5" class="role">Core Blades of the Fleet</text>
+  </g>
+
+  <!-- LEFT TOP: DEFENSE & RECON / CYBERSECURITY -->
+  <g transform="translate(28, 44)">
+    <rect width="336" height="128" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#F28C45" stroke-width="1.8"/>
+    <rect width="336" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="336" height="15" fill="#123B50"/>
+    <text x="168" y="20" text-anchor="middle" fill="#F28C45" font-size="12.5" class="cat">🛡️ RECON &amp; HAKI · CYBERSECURITY</text>
+    <text x="168" y="56" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">Nmap  ·  Burp Suite  ·  Wireshark</text>
+    <text x="168" y="81" text-anchor="middle" fill="#F2E6C9" font-size="13.5" class="tech">Autopsy  ·  OSQuery  ·  Linux</text>
+    <text x="168" y="108" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">OWASP · SQLi/XSS · Zero Trust IAM</text>
+  </g>
+
+  <!-- LEFT MID: SCIENCE LAB / AI & ML -->
+  <g transform="translate(22, 236)">
+    <rect width="322" height="128" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#167C80" stroke-width="1.8"/>
+    <rect width="322" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="322" height="15" fill="#123B50"/>
+    <text x="161" y="20" text-anchor="middle" fill="#E7BC68" font-size="12.5" class="cat">🧬 CIPHER LAB · AI &amp; ML</text>
+    <text x="161" y="56" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">PyTorch  ·  TensorFlow  ·  OpenCV</text>
+    <text x="161" y="81" text-anchor="middle" fill="#F2E6C9" font-size="13.5" class="tech">CNNs  ·  Vision Transformers (ViT)</text>
+    <text x="161" y="108" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">MTCNN · Deepfake Forensics · AUC/HTER</text>
+  </g>
+
+  <!-- LEFT BOTTOM: SHIP'S HOLD / DATABASES -->
+  <g transform="translate(36, 424)">
+    <rect width="328" height="124" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#E7BC68" stroke-width="1.6"/>
+    <rect width="328" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="328" height="15" fill="#123B50"/>
+    <text x="164" y="20" text-anchor="middle" fill="#E7BC68" font-size="12.5" class="cat">🗝️ TREASURE HOLD · DATABASES</text>
+    <text x="164" y="56" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">MongoDB  ·  MySQL  ·  PostgreSQL</text>
+    <text x="164" y="81" text-anchor="middle" fill="#F2E6C9" font-size="13.5" class="tech">SQLite  ·  Redis  ·  Bull Queue</text>
+    <text x="164" y="106" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">Prisma ORM · JDBC</text>
+  </g>
+
+  <!-- RIGHT TOP: CROW'S NEST / FRONTEND -->
+  <g transform="translate(836, 44)">
+    <rect width="336" height="128" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#167C80" stroke-width="1.8"/>
+    <rect width="336" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="336" height="15" fill="#123B50"/>
+    <text x="168" y="20" text-anchor="middle" fill="#E7BC68" font-size="12.5" class="cat">🔭 CROW'S NEST · FRONTEND</text>
+    <text x="168" y="56" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">React  ·  Next.js  ·  Vite</text>
+    <text x="168" y="81" text-anchor="middle" fill="#F2E6C9" font-size="13.5" class="tech">HTML5  ·  CSS3  ·  Tailwind CSS</text>
+    <text x="168" y="108" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">Charting UI &amp; Visual Systems</text>
+  </g>
+
+  <!-- RIGHT MID: ENGINE ROOM / BACKEND -->
+  <g transform="translate(856, 236)">
+    <rect width="322" height="128" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#E7BC68" stroke-width="1.6"/>
+    <rect width="322" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="322" height="15" fill="#123B50"/>
+    <text x="161" y="20" text-anchor="middle" fill="#E7BC68" font-size="12.5" class="cat">⚙️ ENGINE ROOM · BACKEND</text>
+    <text x="161" y="56" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">Node.js  ·  Express.js</text>
+    <text x="161" y="81" text-anchor="middle" fill="#F2E6C9" font-size="13.5" class="tech">Flask  ·  FastAPI</text>
+    <text x="161" y="108" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">REST · Swagger · JWT · OAuth 2.0</text>
+  </g>
+
+  <!-- RIGHT BOTTOM: SHIPWRIGHT / DEVOPS -->
+  <g transform="translate(836, 424)">
+    <rect width="336" height="124" rx="12" fill="#07111A" fill-opacity="0.96" stroke="#F28C45" stroke-width="1.8"/>
+    <rect width="336" height="30" rx="12" fill="#123B50"/>
+    <rect y="15" width="336" height="15" fill="#123B50"/>
+    <text x="168" y="20" text-anchor="middle" fill="#F28C45" font-size="12.5" class="cat">⛵ SHIPWRIGHT · DEVOPS</text>
+    <text x="168" y="56" text-anchor="middle" fill="#F5F5F0" font-size="13.5" class="tech">Docker  ·  Kubernetes</text>
+    <text x="168" y="81" text-anchor="middle" fill="#F2E6C9" font-size="13.5" class="tech">Jenkins  ·  GitHub Actions</text>
+    <text x="168" y="106" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">Nginx · AWS EC2 · CI/CD Rigging</text>
+  </g>
+
+  <text x="600" y="580" text-anchor="middle" fill="#9FD1D3" font-size="11.5" class="tech">
+    VERIFIED CREW STACK ACROSS AVAP · ZEROIAM · SECURITY STUDIO · FORENSIC-AI · CYBERXP · GMAIL CAMPAIGNER
+  </text>
+</svg>

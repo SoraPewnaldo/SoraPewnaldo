@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Grand Line Wanted Poster Style Explorer Dossier for Ayush Dakwal">
+  <defs>
+    <linearGradient id="oceanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <linearGradient id="parchmentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7EDD5"/>
+      <stop offset="55%" stop-color="#F2E6C9"/>
+      <stop offset="100%" stop-color="#E1CA98"/>
+    </linearGradient>
+    <style>
+      .wanted { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 8px; }
+      .subwanted { font-family: Georgia, 'Times New Roman', serif; font-weight: 800; letter-spacing: 2.5px; }
+      .quoteText { font-family: Georgia, 'Times New Roman', serif; font-style: italic; letter-spacing: 0.4px; }
+      .heading { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 800; letter-spacing: 1px; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#oceanBg)" stroke="#E7BC68" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Weathered Bounty Parchment Poster -->
+  <path d="M 24 20 L 1176 20 L 1172 95 L 1178 165 L 1173 280 L 26 280 L 22 195 L 28 110 Z" fill="url(#parchmentGrad)" stroke="#7A4F25" stroke-width="3"/>
+  <rect x="38" y="34" width="1124" height="232" rx="4" fill="none" stroke="#5A3A1B" stroke-opacity="0.45" stroke-width="1.8"/>
+  <rect x="44" y="40" width="1112" height="220" rx="2" fill="none" stroke="#123B50" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="8 4"/>
+
+  <!-- Corner Nail Pins -->
+  <circle cx="52" cy="48" r="5" fill="#E7BC68" stroke="#5A3A1B" stroke-width="1.5"/>
+  <circle cx="1148" cy="48" r="5" fill="#E7BC68" stroke="#5A3A1B" stroke-width="1.5"/>
+  <circle cx="52" cy="252" r="5" fill="#E7BC68" stroke="#5A3A1B" stroke-width="1.5"/>
+  <circle cx="1148" cy="252" r="5" fill="#E7BC68" stroke="#5A3A1B" stroke-width="1.5"/>
+
+  <!-- Left Pirate-Engineer Crest Medallion -->
+  <g transform="translate(136, 150)">
+    <circle r="76" fill="#0B1925" stroke="#E7BC68" stroke-width="3"/>
+    <circle r="64" fill="none" stroke="#F28C45" stroke-width="1.6" stroke-dasharray="6 4">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="30s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Crossed Cutlass-Keys + Cyber Shield (Original Emblem) -->
+    <line x1="-42" y1="36" x2="42" y2="-36" stroke="#E7BC68" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-42" y1="-36" x2="42" y2="36" stroke="#E7BC68" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 0 -38 L 30 -22 L 25 14 C 20 30 0 42 0 42 C 0 42 -20 30 -25 14 L -30 -22 Z" fill="#167C80" stroke="#F2E6C9" stroke-width="2"/>
+    <text x="0" y="6" text-anchor="middle" fill="#F2E6C9" font-size="20" class="mono" font-weight="900">&lt;/&gt;</text>
+    <text x="0" y="25" text-anchor="middle" fill="#FFE08C" font-size="8.5" class="mono" font-weight="800">GRAND LINE</text>
+  </g>
+
+  <!-- Center Wanted Poster Copy (No fake Berry bounty!) -->
+  <g transform="translate(242, 48)">
+    <text x="0" y="38" fill="#3D240E" font-size="40" class="wanted">WANTED</text>
+    <text x="278" y="33" fill="#B93822" font-size="14" class="subwanted">· NAVIGATOR &amp; SECURITY ENGINEER ·</text>
+    <rect x="650" y="12" width="212" height="28" rx="14" fill="#B93822"/>
+    <text x="756" y="30" text-anchor="middle" fill="#F7EDD5" font-size="11.5" class="mono" font-weight="800">OPEN FOR INTERNSHIPS</text>
+
+    <line x1="0" y1="52" x2="735" y2="52" stroke="#5A3A1B" stroke-width="2"/>
+
+    <text x="0" y="84" fill="#0B1925" font-size="24" class="heading">AYUSH DAKWAL  ·  CAPTAIN "SORAPEWNALDO"</text>
+    <text x="0" y="112" fill="#123B50" font-size="14.5" class="mono" font-weight="700">
+      🎓 B.Tech CSE (Cybersecurity) · NIIT University (2027) · 📍 India
+    </text>
+
+    <!-- Piracy / Engineering Specialties -->
+    <g transform="translate(0, 132)">
+      <rect x="0" y="0" width="172" height="32" rx="6" fill="#0B1925" stroke="#E7BC68"/>
+      <text x="86" y="20.5" text-anchor="middle" fill="#F2E6C9" font-size="12" class="mono" font-weight="700">⚔️ AppSec &amp; VA</text>
+
+      <rect x="184" y="0" width="186" height="32" rx="6" fill="#167C80" stroke="#0B1925"/>
+      <text x="277" y="20.5" text-anchor="middle" fill="#F5F5F0" font-size="12" class="mono" font-weight="700">🔬 AI &amp; Forensics</text>
+
+      <rect x="382" y="0" width="176" height="32" rx="6" fill="#0B1925" stroke="#E7BC68"/>
+      <text x="470" y="20.5" text-anchor="middle" fill="#F2E6C9" font-size="12" class="mono" font-weight="700">🏰 Zero Trust IAM</text>
+
+      <rect x="570" y="0" width="172" height="32" rx="6" fill="#123B50" stroke="#F28C45"/>
+      <text x="656" y="20.5" text-anchor="middle" fill="#F5F5F0" font-size="12" class="mono" font-weight="700">⛵ Full-Stack Dev</text>
+    </g>
+
+    <line x1="0" y1="180" x2="735" y2="180" stroke="#5A3A1B" stroke-width="1" stroke-opacity="0.4"/>
+    <text x="0" y="203" fill="#4A2D12" font-size="14.5" class="quoteText">
+      "Building secure systems. Breaking insecure ones. Chasing the next adventure."
+    </text>
+  </g>
+
+  <!-- Right Grand Line Wax Seal -->
+  <g transform="translate(1078, 178) rotate(-12)">
+    <circle r="54" fill="#B93822" fill-opacity="0.12" stroke="#B93822" stroke-width="3"/>
+    <circle r="45" fill="none" stroke="#B93822" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="0" y="-12" text-anchor="middle" fill="#B93822" font-size="10.5" class="mono" font-weight="800">GRAND LINE</text>
+    <text x="0" y="5" text-anchor="middle" fill="#B93822" font-size="13" class="mono" font-weight="900">CYBERSEC</text>
+    <text x="0" y="21" text-anchor="middle" fill="#B93822" font-size="10.5" class="mono" font-weight="800">EXPLORER</text>
+  </g>
+</svg>

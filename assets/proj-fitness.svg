@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="100%" role="img" aria-label="Smart Fitness and Exercise Tracker Illustration">
+  <defs>
+    <linearGradient id="fitBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1925"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <style>.m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 700; }</style>
+  </defs>
+  <rect width="360" height="190" rx="12" fill="url(#fitBg)" stroke="#167C80" stroke-width="1.6"/>
+  <!-- Pulse Line & Sensor -->
+  <g transform="translate(24, 34)">
+    <rect width="128" height="122" rx="8" fill="#08131D" stroke="#167C80"/>
+    <polyline points="10,64 32,64 42,36 54,88 68,26 80,76 92,64 118,64" fill="none" stroke="#F28C45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="1.8s" repeatCount="indefinite"/>
+    </polyline>
+    <text x="64" y="108" text-anchor="middle" fill="#E7BC68" font-size="10" class="m">IOT + MYSQL JDBC</text>
+  </g>
+  <g transform="translate(170, 34)">
+    <text x="0" y="18" fill="#E7BC68" font-size="11.5" class="m">SMART FITNESS</text>
+    <text x="0" y="44" fill="#F5F5F0" font-size="10.5" class="m">▸ Next.js + JS + CSS</text>
+    <text x="0" y="64" fill="#9FD1D3" font-size="10.5" class="m">▸ Java (OOP) + JDBC</text>
+    <text x="0" y="84" fill="#9FD1D3" font-size="10.5" class="m">▸ MySQL Telemetry DB</text>
+    <text x="0" y="104" fill="#F2E6C9" font-size="10.5" class="m">▸ IoT Hardware Sensors</text>
+    <text x="0" y="126" fill="#167C80" font-size="10.5" class="m">Academic Archive Build</text>
+  </g>
+</svg>

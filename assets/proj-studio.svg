@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="100%" role="img" aria-label="Security Studio Offline Workspace Illustration">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1925"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <style>.m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 700; }</style>
+  </defs>
+  <rect width="360" height="190" rx="12" fill="url(#stBg)" stroke="#167C80" stroke-width="1.6"/>
+  <!-- Toolbox / Vault Modules Grid -->
+  <g transform="translate(22, 26)">
+    <rect width="316" height="138" rx="8" fill="#08131D" stroke="#E7BC68" stroke-opacity="0.5"/>
+    <circle cx="18" cy="16" r="4" fill="#F28C45"/>
+    <circle cx="32" cy="16" r="4" fill="#E7BC68"/>
+    <circle cx="46" cy="16" r="4" fill="#167C80"/>
+    <text x="64" y="20" fill="#E7BC68" font-size="11" class="m">SECURITY STUDIO v1.2.0</text>
+    <rect x="14" y="34" width="90" height="36" rx="6" fill="#123B50" stroke="#167C80"/>
+    <text x="59" y="56" text-anchor="middle" fill="#F5F5F0" font-size="10.5" class="m">39 TOOLS</text>
+    <rect x="113" y="34" width="90" height="36" rx="6" fill="#123B50" stroke="#F28C45"/>
+    <text x="158" y="56" text-anchor="middle" fill="#F2E6C9" font-size="10.5" class="m">4 PLAYBOOKS</text>
+    <rect x="212" y="34" width="90" height="36" rx="6" fill="#123B50" stroke="#E7BC68"/>
+    <text x="257" y="56" text-anchor="middle" fill="#E7BC68" font-size="10.5" class="m">HTTP CLIENT</text>
+    <text x="14" y="96" fill="#9FD1D3" font-size="10.5" class="m">▸ Client-Side Zero-Telemetry Vault</text>
+    <text x="14" y="116" fill="#9FD1D3" font-size="10.5" class="m">▸ Local SQLite · Node VM Plugin Sandbox</text>
+  </g>
+</svg>

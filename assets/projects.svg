@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" width="100%" role="img" aria-label="Chapter 04 — The Treasure Vault and Poneglyph Artifacts">
+  <defs>
+    <linearGradient id="vaultGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07111A"/>
+      <stop offset="50%" stop-color="#123B50"/>
+      <stop offset="100%" stop-color="#07111A"/>
+    </linearGradient>
+    <style>
+      .h { font-family: Georgia, 'Times New Roman', serif; font-weight: 900; letter-spacing: 3px; }
+      .m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="1200" height="118" rx="14" fill="url(#vaultGrad)" stroke="#E7BC68" stroke-opacity="0.6" stroke-width="1.6"/>
+  <path d="M 32 59 L 225 59" stroke="#E7BC68" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M 975 59 L 1168 59" stroke="#E7BC68" stroke-width="2" stroke-opacity="0.65"/>
+  <polygon points="237,59 245,51 253,59 245,67" fill="#F28C45"/>
+  <polygon points="947,59 955,51 963,59 955,67" fill="#F28C45"/>
+  <text x="600" y="46" text-anchor="middle" fill="#F28C45" font-size="12" class="m">CHAPTER 04 // PONEGLYPHS, EXPEDITIONS &amp; TREASURE CHESTS</text>
+  <text x="600" y="84" text-anchor="middle" fill="#F5F5F0" font-size="29" class="h">💰 THE TREASURE VAULT — FEATURED BOUNTIES</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="100%" role="img" aria-label="CyberXP Gamified Cybersecurity Learning Illustration">
+  <defs>
+    <linearGradient id="cxBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1925"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <style>.m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 700; }</style>
+  </defs>
+  <rect width="360" height="190" rx="12" fill="url(#cxBg)" stroke="#E7BC68" stroke-width="1.6"/>
+  <!-- Skill Tree Nodes -->
+  <g transform="translate(26, 36)" stroke="#E7BC68" stroke-width="1.6">
+    <line x1="58" y1="22" x2="26" y2="66"/>
+    <line x1="58" y1="22" x2="90" y2="66"/>
+    <line x1="26" y1="66" x2="58" y2="108"/>
+    <line x1="90" y1="66" x2="58" y2="108"/>
+    <circle cx="58" cy="22" r="12" fill="#F28C45"/>
+    <circle cx="26" cy="66" r="11" fill="#167C80"/>
+    <circle cx="90" cy="66" r="11" fill="#167C80"/>
+    <circle cx="58" cy="108" r="13" fill="#E7BC68"/>
+  </g>
+  <g transform="translate(154, 34)">
+    <text x="0" y="18" fill="#E7BC68" font-size="11.5" class="m">CYBERXP // SKILL TREE</text>
+    <text x="0" y="44" fill="#F5F5F0" font-size="10.5" class="m">▸ 483 TryHackMe Rooms</text>
+    <text x="0" y="64" fill="#9FD1D3" font-size="10.5" class="m">▸ 50+ Trophy Badges</text>
+    <text x="0" y="84" fill="#9FD1D3" font-size="10.5" class="m">▸ React + Express + PG</text>
+    <text x="0" y="104" fill="#F2E6C9" font-size="10.5" class="m">▸ Readiness Score + XP</text>
+    <text x="0" y="126" fill="#F28C45" font-size="10.5" class="m">★ 3 Stars on GitHub</text>
+  </g>
+</svg>

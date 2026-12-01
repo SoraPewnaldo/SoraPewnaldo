@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-label="Navigation Log — Live GitHub Metrics and Language Breakdown for SoraPewnaldo">
+  <defs>
+    <linearGradient id="anaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08131D"/>
+      <stop offset="55%" stop-color="#0B1925"/>
+      <stop offset="100%" stop-color="#123B50"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="0" y="0" width="520" height="18" rx="9"/>
+    </clipPath>
+    <style>
+      .h { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 800; letter-spacing: 2px; }
+      .n { font-family: 'Segoe UI', system-ui, sans-serif; font-weight: 900; }
+      .m { font-family: 'Cascadia Code', Consolas, monospace; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" rx="16" fill="url(#anaBg)" stroke="#E7BC68" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="42" y="42" fill="#E7BC68" font-size="12" class="m">CHAPTER 05 // LOG POSE TELEMETRY (@SoraPewnaldo)</text>
+  <text x="42" y="74" fill="#F5F5F0" font-size="25" class="h">🧭 CAPTAIN'S LOG — FLEET METRICS &amp; LANGUAGES</text>
+  <line x1="42" y1="90" x2="1158" y2="90" stroke="#167C80" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Left 4 Verified Metric Cards -->
+  <g transform="translate(42, 114)">
+    <rect width="124" height="124" rx="12" fill="#123B50" fill-opacity="0.7" stroke="#E7BC68" stroke-opacity="0.5"/>
+    <text x="62" y="54" text-anchor="middle" fill="#E7BC68" font-size="38" class="n">7</text>
+    <text x="62" y="82" text-anchor="middle" fill="#F5F5F0" font-size="12" class="m">PUBLIC</text>
+    <text x="62" y="100" text-anchor="middle" fill="#9FD1D3" font-size="12" class="m">REPOS</text>
+  </g>
+
+  <g transform="translate(182, 114)">
+    <rect width="124" height="124" rx="12" fill="#123B50" fill-opacity="0.7" stroke="#F28C45" stroke-opacity="0.6"/>
+    <text x="62" y="54" text-anchor="middle" fill="#F28C45" font-size="38" class="n">7</text>
+    <text x="62" y="82" text-anchor="middle" fill="#F5F5F0" font-size="12" class="m">TOTAL</text>
+    <text x="62" y="100" text-anchor="middle" fill="#9FD1D3" font-size="12" class="m">STARS</text>
+  </g>
+
+  <g transform="translate(322, 114)">
+    <rect width="124" height="124" rx="12" fill="#123B50" fill-opacity="0.7" stroke="#167C80" stroke-opacity="0.7"/>
+    <text x="62" y="54" text-anchor="middle" fill="#9FD1D3" font-size="38" class="n">4</text>
+    <text x="62" y="82" text-anchor="middle" fill="#F5F5F0" font-size="12" class="m">TOTAL</text>
+    <text x="62" y="100" text-anchor="middle" fill="#9FD1D3" font-size="12" class="m">FORKS</text>
+  </g>
+
+  <g transform="translate(462, 114)">
+    <rect width="124" height="124" rx="12" fill="#123B50" fill-opacity="0.7" stroke="#E7BC68" stroke-opacity="0.5"/>
+    <text x="62" y="54" text-anchor="middle" fill="#F2E6C9" font-size="38" class="n">0</text>
+    <text x="62" y="82" text-anchor="middle" fill="#F5F5F0" font-size="12" class="m">FOLLOWERS</text>
+    <text x="62" y="100" text-anchor="middle" fill="#9FD1D3" font-size="11" class="m">FOLLOWING: 0</text>
+  </g>
+
+  <!-- Right Language Distribution Panel -->
+  <g transform="translate(626, 114)">
+    <text x="0" y="14" fill="#F2E6C9" font-size="13.5" class="m">MOST-USED LANGUAGES (BYTE-WEIGHTED PUBLIC REPOS)</text>
+    <g transform="translate(0, 28)">
+      <rect width="520" height="18" rx="9" fill="#0B1925" stroke="#167C80" stroke-width="1"/>
+      <g clip-path="url(#barClip)">
+        <rect x="0.0" y="0" width="313.7" height="18" fill="#E7BC68"/><rect x="313.7" y="0" width="184.0" height="18" fill="#167C80"/><rect x="497.7" y="0" width="9.5" height="18" fill="#F28C45"/><rect x="507.2" y="0" width="6.3" height="18" fill="#56B4D3"/><rect x="513.5" y="0" width="4.0" height="18" fill="#D97757"/><rect x="517.5" y="0" width="4.0" height="18" fill="#9FD1D3"/>
+      </g>
+      <g transform="translate(0, 20)">
+        <g transform="translate(0, 36)"><circle cx="6" cy="-4" r="5" fill="#E7BC68"/><text x="18" y="0" fill="#F5F5F0" font-size="13" class="m">JavaScript</text><text x="242" y="0" text-anchor="end" fill="#E7BC68" font-size="13" class="m">60.3%</text></g><g transform="translate(265, 36)"><circle cx="6" cy="-4" r="5" fill="#167C80"/><text x="18" y="0" fill="#F5F5F0" font-size="13" class="m">TypeScript</text><text x="242" y="0" text-anchor="end" fill="#E7BC68" font-size="13" class="m">35.4%</text></g><g transform="translate(0, 64)"><circle cx="6" cy="-4" r="5" fill="#F28C45"/><text x="18" y="0" fill="#F5F5F0" font-size="13" class="m">Python</text><text x="242" y="0" text-anchor="end" fill="#E7BC68" font-size="13" class="m">1.8%</text></g><g transform="translate(265, 64)"><circle cx="6" cy="-4" r="5" fill="#56B4D3"/><text x="18" y="0" fill="#F5F5F0" font-size="13" class="m">CSS</text><text x="242" y="0" text-anchor="end" fill="#E7BC68" font-size="13" class="m">1.2%</text></g><g transform="translate(0, 92)"><circle cx="6" cy="-4" r="5" fill="#D97757"/><text x="18" y="0" fill="#F5F5F0" font-size="13" class="m">HTML</text><text x="242" y="0" text-anchor="end" fill="#E7BC68" font-size="13" class="m">0.5%</text></g><g transform="translate(265, 92)"><circle cx="6" cy="-4" r="5" fill="#9FD1D3"/><text x="18" y="0" fill="#F5F5F0" font-size="13" class="m">Other</text><text x="242" y="0" text-anchor="end" fill="#E7BC68" font-size="13" class="m">0.7%</text></g>
+      </g>
+    </g>
+  </g>
+</svg>
